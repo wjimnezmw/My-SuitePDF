@@ -1,0 +1,172 @@
+
+:root {
+  --font-sans: "Segoe UI", "Segoe UI", sans-serif !important;
+  --suite-fondo: #12141c;
+  --suite-texto: #f4f1ea;
+  --suite-texto-2: #c8c2b4;
+  --suite-acento: #e8b86d;
+  --color-indigo-300: #f3d7a1 !important;
+  --color-indigo-400: #e8b86d !important;
+  --color-indigo-500: #e8b86d !important;
+  --color-indigo-600: #e8b86d !important;
+  --color-indigo-700: #f3d7a1 !important;
+  --color-gray-300: #c8c2b4 !important;
+  --color-gray-400: #c8c2b4 !important;
+}
+
+body,
+body.lp {
+  --lp-bg: #12141c !important;
+  --lp-bg-2: #12141c !important;
+  --lp-text: #f4f1ea !important;
+  --lp-text-2: #c8c2b4 !important;
+  --lp-dim: #c8c2b4 !important;
+  --lp-accent: #e8b86d !important;
+  --lp-accent-hover: #f3d7a1 !important;
+  --lp-accent-2: #f3d7a1 !important;
+  --lp-accent-3: #f3d7a1 !important;
+  --lp-white: #f4f1ea !important;
+  --lp-display: "Segoe UI", "Segoe UI", sans-serif !important;
+  font-family: "Segoe UI", "Segoe UI", sans-serif !important;
+  color: #f4f1ea !important;
+  background-color: #12141c !important;
+  background-image:
+    linear-gradient(color-mix(in srgb, #12141c 28%, transparent), color-mix(in srgb, #12141c 46%, transparent)),
+    url("/images/suite-fondo.jpeg") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+.lp-hero-bg {
+  background: none !important;
+  background-image: none !important;
+}
+
+.lp-hero-bg i {
+  display: none;
+}
+
+.lp-h1,
+.lp-h2,
+.lp-nav-logo,
+.category-header,
+#nav-brand,
+#nav-brand a,
+#footer-brand {
+  font-family: "Segoe UI", "Segoe UI", sans-serif !important;
+  color: #f4f1ea !important;
+}
+
+.lp-sub,
+.lp-check,
+.tool-card,
+#footer-copyright {
+  color: #c8c2b4 !important;
+}
+
+.lp-hero .lp-sub {
+  width: fit-content;
+  max-width: 100%;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e8b86d;
+  color: #e8b86d !important;
+}
+
+.lp-hero::before {
+  background: radial-gradient(
+    50% 42% at 50% 0%,
+    color-mix(in srgb, #e8b86d 28%, transparent),
+    transparent 70%
+  ) !important;
+}
+
+.lp-btn--primary {
+  color: #12141c;
+}
+
+.suite-hero-logo {
+  display: block;
+  width: min(220px, 41vw);
+  height: auto;
+  margin: 0 auto 22px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.lp-h1 .dim {
+  color: #D6D1CA !important;
+  font-family: "Segoe UI", "Segoe UI", sans-serif !important;
+}
+
+.lp-h1 .dot {
+  display: none;
+}
+
+.hide-section {
+  display: none !important;
+}
+
+.lp .category-group {
+  margin-top: 12px !important;
+}
+
+.lp .category-header {
+  justify-content: flex-start !important;
+  gap: 14px !important;
+  margin: 0 !important;
+  padding: 15px 16px !important;
+  border: 1px solid rgba(232, 184, 109, 0.32) !important;
+  border-radius: 16px !important;
+  background: rgba(12, 16, 14, 0.78) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  color: #f4f1ea !important;
+  font-size: 1.05rem !important;
+  font-weight: 650 !important;
+  letter-spacing: 0.01em;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.lp .category-header::before {
+  content: "";
+  width: 4px;
+  height: 22px;
+  border-radius: 999px;
+  background: #e8b86d;
+  flex: none;
+}
+
+.lp .category-header > span {
+  margin-right: auto;
+}
+
+.lp .category-header:hover {
+  border-color: #e8b86d !important;
+  background: rgba(12, 16, 14, 0.9) !important;
+  color: #f4f1ea !important;
+}
+
+.lp .category-chevron {
+  display: inline-grid !important;
+  place-items: center;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 999px;
+  background: rgba(232, 184, 109, 0.16);
+  color: #e8b86d !important;
+  flex: none;
+}
+
+.lp .category-chevron svg {
+  width: 18px;
+  height: 18px;
+}
+
+.lp .category-group:not(.collapsed) .category-tools {
+  margin-top: 12px;
+  border-radius: 16px;
+  overflow: hidden;
+}

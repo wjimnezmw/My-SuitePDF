@@ -1,0 +1,39 @@
+Suite PDF — lista corta para el laboratorio
+===========================================
+
+1) En este PC, para generar el zip limpio (sin certs):
+   powershell -ExecutionPolicy Bypass -File scripts\suite\empaquetar-laboratorio.ps1
+   El archivo queda en el Escritorio: SuitePDF-laboratorio-FECHA.zip
+
+   O solo comprobar:
+   node scripts\suite\preparar-traslado.mjs
+
+2) Envíe ese zip al laboratorio. Ya no incluye la carpeta certs.
+
+3) En el laboratorio:
+   - Instale Node.js 24 si no está
+   - Deje la carpeta en D:\SuitePDF
+   - Recomendado: carpeta servicio\ → instalar.bat (administrador, sin ventana CMD)
+   - Alternativa: iniciar.bat (deja la ventana abierta)
+   - Compruebe: servicio\estado.bat
+   - En este equipo: http://127.0.0.1:8080
+   - Desde otro PC: https://IP-DEL-LAB:8443
+
+4) Firewall (PowerShell como administrador):
+   New-NetFirewallRule -DisplayName "Suite PDF 8080" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8080 -Profile Private
+   New-NetFirewallRule -DisplayName "Suite PDF 8443" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8443 -Profile Private
+
+5) En cada PC de la demo, instale certs\suitepdf.cer
+   en "Entidades de certificación raíz de confianza".
+   Cierre el navegador y vuelva a abrir https://IP-DEL-LAB:8443
+
+6) Documentacion (carpeta documentacion\):
+   LEEME.md                     → índice
+   TRASLADO_LABORATORIO.md      → pasos del traslado
+   INSTALACION_SERVIDOR.md      → instalación detallada
+   PRESENTACION_EJECUTIVA.md    → presentación para dirección
+   PRESENTACION_SUITE_PDF.md    → sustentación de la reunión
+   servicio\LEEME.txt           → gestión del servicio
+
+No publique los puertos a internet.
+Con el servicio no hace falta dejar una ventana abierta.

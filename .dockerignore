@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+coverage
+# dist NO se excluye: la imagen de AlmaLinux copia esa carpeta ya construida.
+.git
+.gitignore
+.env
+*.md
+.vscode
+.idea

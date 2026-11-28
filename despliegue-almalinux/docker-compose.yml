@@ -1,0 +1,32 @@
+# Suite PDF en Docker (AlmaLinux u otro host con Docker)
+# Uso:
+#   cd /ruta/SuitePDF
+#   docker compose -f despliegue-almalinux/docker-compose.yml up -d --build
+#
+# El WAF/proxy externo apunta a este host:8080 (HTTP interno).
+# HTTPS y COOP/COEP hacia el usuario los debe cuidar el WAF.
+
+services:
+  suitepdf:
+    build:
+      context: ..
+      dockerfile: despliegue-almalinux/Dockerfile
+    image: suitepdf-monomeros:final
+    container_name: suitepdf
+    restart: unless-stopped
+    ports:
+      # Solo red interna / hacia el WAF. No publicar a internet.
+      - "8080:8080"
+    # Si el WAF está en la misma máquina Docker y usa host network, puede usar:
+    # network_mode: bridge
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:size=64m
+      - /var/run:size=16m
+      - /tmp:size=16m
+      - /var/log/nginx:size=32m
+    security_opt:
+      - no-new-privileges:true
+    # Límite orientativo; ajústelo en el servidor
+    mem_limit: 1g
+    cpus: "2.0"

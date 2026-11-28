@@ -1,0 +1,15 @@
+Suite PDF — carpeta del servicio
+================================
+
+Todos los archivos de gestion del servicio estan aqui.
+
+  instalar.bat      Instala y arranca el servicio (administrador)
+  desinstalar.bat   Detiene y quita el servicio (administrador)
+  estado.bat        Muestra si esta en marcha
+  puertos.env       Puertos 8080 y 8443 (editar si hace falta)
+
+El servicio arranca al encender el equipo, sin ventana de CMD.
+El registro queda en ..\logs\servicio.log
+
+Documentacion de la empresa: ..\documentacion\LEEME.md
+Arranque manual con ventana: ..\iniciar.bat
