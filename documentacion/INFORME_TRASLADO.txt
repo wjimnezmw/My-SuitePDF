@@ -1,0 +1,52 @@
+Informe de traslado — Suite PDF
+Fecha: 8/11/2026, 7:04:15 p. m.
+Carpeta: D:\Proyectos_UE5\SuitePDF
+
+Obligatorios
+OK  Portada construida  (dist/index.html)
+OK  Logo de Monómeros  (dist/images/logo-mcv.png)
+OK  Fondo de la portada  (dist/images/suite-fondo.jpeg)
+OK  Colores y tipografía  (dist/suite-tema.css)
+OK  Textos en español  (dist/locales/es/common.json)
+OK  Motor PyMuPDF  (dist/wasm/pymupdf/dist/index.js)
+OK  Motor Ghostscript  (dist/wasm/gs/gs.js)
+OK  Motor CoherentPDF  (dist/wasm/cpdf/coherentpdf.browser.min.js)
+OK  Motor OCR  (dist/wasm/ocr/worker.min.js)
+OK  Motor LibreOffice (Word/Excel)  (dist/libreoffice-wasm/soffice.js)
+OK  LibreOffice WASM  (dist/libreoffice-wasm/soffice.wasm.gz)
+OK  LibreOffice data  (dist/libreoffice-wasm/soffice.data.gz)
+OK  Módulo Fusionar PDF  (dist/merge-pdf.html)
+OK  Módulo Word a PDF  (dist/word-to-pdf.html)
+OK  Servidor local  (scripts/suite/servir.mjs)
+OK  Creación de certificado  (scripts/suite/crear-certificado.ps1)
+OK  Arranque manual  (iniciar.bat)
+OK  Instalación del servicio  (servicio/instalar.bat)
+OK  Ejecución del servicio  (servicio/ejecutar.cmd)
+OK  Estado del servicio  (servicio/estado.bat)
+OK  Índice de documentación  (documentacion/LEEME.md)
+OK  Guía de traslado  (documentacion/TRASLADO_LABORATORIO.md)
+OK  Guía de instalación  (documentacion/INSTALACION_SERVIDOR.md)
+OK  Documento de presentación  (documentacion/PRESENTACION_SUITE_PDF.md)
+OK  Presentación ejecutiva  (documentacion/PRESENTACION_EJECUTIVA.md)
+OK  Licencia AGPL  (LICENSE)
+
+Recomendados
+OK  Dependencias (recomendado llevarlas)  (node_modules)
+OK  Motores de respaldo  (public/wasm)
+OK  Original del logo  (.mcv/Logo_MCV.png)
+OK  Original del fondo  (.mcv/Fondo1.jpeg)
+OK  Traducciones de preguntas frecuentes  (translations/es/content.json)
+
+Tamaños aproximados
+   289.9 MB  dist
+  1012.8 MB  node_modules
+   123.0 MB  public/wasm
+    74.3 MB  public/libreoffice-wasm
+     0.0 MB  documentacion
+     0.0 MB  servicio
+
+AVISO: existe la carpeta certs. Bórrela en el laboratorio antes del primer arranque.
+
+RESULTADO: LISTO PARA TRASLADAR.
+Copie la carpeta SuitePDF completa. En el laboratorio use servicio\instalar.bat o iniciar.bat.
+Siga documentacion\TRASLADO_LABORATORIO.md

@@ -1,0 +1,23 @@
+# Opcional: solo si prefiere el servidor Node en lugar de nginx.
+# En AlmaLinux lo recomendado es nginx (nginx-suitepdf.conf).
+
+[Unit]
+Description=Suite PDF (Node static server)
+After=network.target
+
+[Service]
+Type=simple
+User=suitepdf
+Group=suitepdf
+WorkingDirectory=/opt/suitepdf
+Environment=SUITE_HOST=127.0.0.1
+Environment=SUITE_PORT=8080
+Environment=SUITE_TLS_PORT=8443
+ExecStart=/usr/bin/node /opt/suitepdf/scripts/suite/servir.mjs
+Restart=on-failure
+RestartSec=3
+
+# Si usa solo nginx, no active esta unidad.
+
+[Install]
+WantedBy=multi-user.target

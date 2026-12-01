@@ -1,0 +1,24 @@
+{
+  "nombre": "Suite PDF",
+  "titulo": "Suite",
+  "destacado": "PDF",
+  "linea": "MONÓMEROS",
+  "colorLinea": "#D6D1CA",
+  "mensaje": "Unir, dividir, firmar, convertir y mucho mas en una sola herramienta.",
+  "mensajeEn": "Merge, split, sign, convert and much more in a single tool.",
+  "subtituloHerramientas": "Elige una herramienta. Todo el trabajo queda en este equipo, sin internet.",
+  "subtituloHerramientasEn": "Choose a tool. All the work stays on this computer, with no internet.",
+  "pie": "Suite PDF · uso local · sin conexión",
+  "fuente": "Segoe UI",
+  "fuenteArchivo": "",
+  "logo": "logo.svg",
+  "fondoImagen": ".mcv/Fondo1.jpeg",
+  "logoSuperior": ".mcv/Logo_MCV.png",
+  "colores": {
+    "fondo": "#12141c",
+    "texto": "#f4f1ea",
+    "textoSecundario": "#c8c2b4",
+    "acento": "#e8b86d",
+    "acentoHover": "#f3d7a1"
+  }
+}

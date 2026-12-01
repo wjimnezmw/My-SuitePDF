@@ -1,0 +1,11 @@
+Suite PDF (Monómeros)
+=====================
+
+Documentacion de la empresa:  documentacion\LEEME.md
+Servicio Windows:             servicio\LEEME.txt
+AlmaLinux 10 + Docker + WAF:  documentacion\INSTALACION_ALMALINUX.md
+                              despliegue-almalinux\  (docker compose up -d --build)
+
+Arranque manual Windows:      iniciar.bat
+Instalar servicio Windows:    servicio\instalar.bat
+Personalizar marca:           personalizar.bat

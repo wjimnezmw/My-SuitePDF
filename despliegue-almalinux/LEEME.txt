@@ -1,0 +1,34 @@
+Suite PDF — despliegue AlmaLinux 10 (version final)
+===================================================
+
+Misma aplicacion que en Windows (carpeta dist). Ambiente aislado con Docker.
+Imagen: suitepdf-monomeros:final
+No usa internet al servir la suite. El WAF externo pone HTTPS.
+
+RECOMENDADO (Docker):
+  docker-compose.yml          Contenedor suitepdf
+  Dockerfile                  Imagen local (usa dist/, no baja BentoPDF)
+  nginx-docker.conf           Cabeceras COOP/COEP dentro del contenedor
+
+En el servidor AlmaLinux:
+  cd /ruta/SuitePDF
+  sudo docker compose -f despliegue-almalinux/docker-compose.yml up -d --build
+  curl -I http://127.0.0.1:8080/
+
+ALTERNATIVA (nginx en el host, sin Docker):
+  instalar.sh
+  nginx-suitepdf.conf
+
+WAF / proxy externo:
+  proxy-headers-ejemplo.conf  HTTPS + conservar COOP/COEP
+
+Paso a paso de montaje y puesta en marcha:
+  ../documentacion/GUIA_MONTAJE_ALMALINUX.md
+
+Auditoria MDS-001 y correcciones:
+  ../documentacion/AUDITORIA_Y_CORRECCIONES.md
+
+Detalle de arquitectura y cabeceras:
+  ../documentacion/INSTALACION_ALMALINUX.md
+
+No use la imagen publica bentopdf de internet: no tiene la marca Monomeros.
